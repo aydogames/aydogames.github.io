@@ -1,0 +1,19 @@
+:root{--bg:#0c0220;--panel:#1a0838;--cyan:#2de2e6;--pink:#ff3cac;--sun:#ffd23f;--text:#efe9ff;--muted:#b7a9d6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+a{color:var(--cyan)}
+.hero{display:block;width:100%;aspect-ratio:16/9;max-height:62vh;object-fit:cover}
+main{max-width:880px;margin:0 auto;padding:32px 20px 64px}
+h1,h2{letter-spacing:.04em}
+.game{display:flex;gap:24px;align-items:center;background:var(--panel);border:1px solid #3a1d6b;border-radius:18px;padding:24px;flex-wrap:wrap}
+.game img.icon{width:120px;height:120px;border-radius:24px}
+.game .info{flex:1;min-width:240px}
+.game h2{margin:0 0 6px;color:var(--pink)}
+.btn{display:inline-block;margin-top:12px;padding:10px 20px;border-radius:999px;background:linear-gradient(90deg,var(--cyan),var(--pink));color:#0c0220;font-weight:700;text-decoration:none}
+footer{border-top:1px solid #2a1450;margin-top:48px;padding-top:20px;color:var(--muted);font-size:.9em}
+footer a{color:var(--muted)}
+.doc{max-width:720px}
+.doc h1{color:var(--pink)}
+.doc h2{font-size:1.2em;margin-top:1.8em;color:var(--cyan)}
+.top{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text);font-weight:700;letter-spacing:.12em}
+.top img{width:40px;height:40px;border-radius:10px}
