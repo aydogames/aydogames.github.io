@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4096" height="2304" viewBox="0 0 4096 2304">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c0220"/><stop offset=".62" stop-color="#3a0c66"/><stop offset=".62" stop-color="#120430"/><stop offset="1" stop-color="#0c0220"/></linearGradient>
+<linearGradient id="sun" gradientUnits="userSpaceOnUse" x1="0" y1="560" x2="0" y2="1430"><stop offset="0" stop-color="#ffd23f"/><stop offset=".55" stop-color="#ff6b5b"/><stop offset="1" stop-color="#ff3cac"/></linearGradient>
+<linearGradient id="st" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1430"><stop offset="0" stop-color="#2de2e6"/><stop offset="1" stop-color="#ff3cac"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="24" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<mask id="m"><rect width="4096" height="2304" fill="#fff"/><rect y="1180" width="4096" height="26" fill="#000"/><rect y="1260" width="4096" height="38" fill="#000"/><rect y="1350" width="4096" height="52" fill="#000"/></mask>
+<clipPath id="ground"><rect y="1430" width="4096" height="874"/></clipPath>
+</defs>
+<rect width="4096" height="2304" fill="url(#sky)"/>
+<g fill="#fff" opacity=".7"><circle cx="420" cy="260" r="5"/><circle cx="900" cy="520" r="4"/><circle cx="1500" cy="180" r="6"/><circle cx="2700" cy="240" r="5"/><circle cx="3300" cy="560" r="4"/><circle cx="3720" cy="200" r="6"/><circle cx="640" cy="900" r="4"/><circle cx="3500" cy="980" r="5"/><circle cx="1150" cy="1150" r="3"/><circle cx="2950" cy="1100" r="4"/></g>
+<circle cx="2048" cy="1000" r="560" fill="url(#sun)" mask="url(#m)" filter="url(#glow)"/>
+<rect y="1430" width="4096" height="874" fill="#0e0326"/>
+<g clip-path="url(#ground)" stroke="#ff3cac" stroke-opacity=".55" stroke-width="6" filter="url(#glow)">
+<line x1="0" y1="1436" x2="4096" y2="1436" stroke-width="10" stroke="#2de2e6" stroke-opacity="1"/>
+<line x1="0" y1="1490" x2="4096" y2="1490"/><line x1="0" y1="1570" x2="4096" y2="1570"/><line x1="0" y1="1690" x2="4096" y2="1690"/><line x1="0" y1="1860" x2="4096" y2="1860"/><line x1="0" y1="2100" x2="4096" y2="2100"/>
+<g id="v"><line x1="2048" y1="1430" x2="2048" y2="2304"/><line x1="1848" y1="1430" x2="1448" y2="2304"/><line x1="1648" y1="1430" x2="848" y2="2304"/><line x1="1448" y1="1430" x2="248" y2="2304"/><line x1="1248" y1="1430" x2="-352" y2="2304"/><line x1="1048" y1="1430" x2="-952" y2="2304"/><line x1="848" y1="1430" x2="-1552" y2="2304"/>
+<line x1="2248" y1="1430" x2="2648" y2="2304"/><line x1="2448" y1="1430" x2="3248" y2="2304"/><line x1="2648" y1="1430" x2="3848" y2="2304"/><line x1="2848" y1="1430" x2="4448" y2="2304"/><line x1="3048" y1="1430" x2="5048" y2="2304"/><line x1="3248" y1="1430" x2="5648" y2="2304"/></g>
+</g>
+<path transform="translate(1251.6 203.6) scale(3.1111)" d="M256 120 L360 390 L310 390 L256 245 L202 390 L152 390 Z" fill="#120430" stroke="#2de2e6" stroke-width="8" stroke-linejoin="round" filter="url(#glow)"/>
+<text x="2048" y="1820" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="250" letter-spacing="60" fill="#fff" stroke="#2de2e6" stroke-width="6" filter="url(#glow)">AYDO GAMES</text>
+</svg>
